@@ -1,0 +1,15 @@
+cv/
+venv/
+__pycache__/
+*.so
+*.dylib
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.zip
+*.tar
+*.gz
+.DS_Store
+.idea/
+.vscode/

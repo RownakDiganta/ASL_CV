@@ -1,0 +1,17 @@
+{
+  "Client 1": [],
+  "Client 2": [
+    "Burger"
+  ],
+  "Client 3": [
+    "Burger"
+  ],
+  "Client 4": [
+    "Pizza",
+    "Burger",
+    "Pizza"
+  ],
+  "Client 5": [
+    "Burger"
+  ]
+}
